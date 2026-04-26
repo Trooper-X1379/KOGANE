@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>KOGANE</title>
+    <link rel="stylesheet" href="app.css">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <div class="servers-bar">
+            <div id="serverIcons"></div>
+            <button id="addServerBtn" onclick="createServer()">+</button>
+        </div>
+
+        <div class="channels">
+            <h3 id="serverName"></h3>
+            <div id="channelList"></div>
+            <button id="addChannelBtn" onclick="createChannel()">+ Channel</button>
+        </div>
+
+        <div class="chat-container">
+            <div class="chat-header">
+                # <span id="channelName"></span>
+            </div>
+
+            <div id="chatBox" class="chat-box"></div>
+
+            <div id="mediaPanel"></div>
+
+            <div class="input-box">
+                <button onclick="openEmojiPicker()">😀</button>
+                <button onclick="openGIFPicker()">GIF</button>
+                <button onclick="openStickerPicker()">Sticker</button>
+                <input id="messageInput" placeholder="Type message...">
+                <button onclick="sendMessage()">Send</button>
+            </div>
+        </div>
+
+        <div class="members-panel">
+            <h4 id="memberCount"></h4>
+            <div id="memberList"></div>
+            <button onclick="addMember()">+ Add Member</button>
+        </div>
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,157 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(135deg, #2b0a7a, #c2185b);
+    color: white;
+}
+
+.app {
+    display: flex;
+    height: 100vh;
+}
+
+.servers-bar {
+    width: 80px;
+    background: rgba(233, 7, 192, 0);
+    backdrop-filter: blur(10px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+}
+
+.server-icon {
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(135deg, #00f0ff, #ff00c8);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.server-icon:hover {
+    transform: scale(1.1);
+}
+
+.channels {
+    width: 240px;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(10px);
+    padding: 10px;
+}
+
+.channel-item {
+    padding: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.channel-item:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.chat-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.chat-header {
+    padding: 10px;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(10px);
+}
+
+.chat-box {
+    flex: 1;
+    padding: 10px;
+    overflow-y: auto;
+}
+
+.message {
+    max-width: 60%;
+    margin-bottom: 10px;
+}
+
+.left {
+    text-align: left;
+}
+
+.right {
+    text-align: right;
+    margin-left: auto;
+}
+
+.meta {
+    font-size: 12px;
+    color: #ddd;
+}
+
+.bubble {
+    background: rgba(255, 255, 255, 0.12);
+    padding: 8px;
+    border-radius: 12px;
+    backdrop-filter: blur(6px);
+}
+
+.right .bubble {
+    background: linear-gradient(135deg, #00f0ff, #ff00c8);
+}
+
+#mediaPanel {
+    position: absolute;
+    bottom: 70px;
+    left: 20px;
+    width: 260px;
+    height: 250px;
+    overflow-y: auto;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 10px;
+    padding: 10px;
+    display: none;
+    backdrop-filter: blur(10px);
+}
+
+#mediaPanel img {
+    width: 100%;
+    margin-bottom: 8px;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+.input-box {
+    display: flex;
+    padding: 10px;
+    background: rgba(255, 255, 255, 0.08);
+    gap: 5px;
+    backdrop-filter: blur(10px);
+}
+
+input {
+    flex: 1;
+    background: rgba(255, 255, 255, 0.12);
+    border: none;
+    color: white;
+    padding: 8px;
+    border-radius: 8px;
+}
+
+.members-panel {
+    width: 240px;
+    background: rgba(255, 255, 255, 0.08);
+    padding: 10px;
+    backdrop-filter: blur(10px);
+}
+
+.member {
+    background: rgba(255, 255, 255, 0.12);
+    padding: 6px;
+    margin-bottom: 5px;
+    border-radius: 6px;
+}

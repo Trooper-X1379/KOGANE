@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thank You</title>
+
+  <style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #2b0a7a, #c2185b);
+  color: white;
+  text-align: center;
+}
+
+.thank-card {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 40px;
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  width: 320px;
+  position: relative;
+  transition: 0.3s;
+}
+
+.thank-card::before {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  border-radius: 20px;
+  background: linear-gradient(45deg, #00f0ff, #ff00c8, #00f0ff);
+  opacity: 0;
+  transition: 0.4s;
+  z-index: -1;
+}
+
+.thank-card:hover::before {
+  opacity: 1;
+  filter: blur(12px);
+}
+
+.thank-card h2 {
+  margin-bottom: 15px;
+}
+
+.thank-card p {
+  opacity: 0.9;
+  margin-bottom: 20px;
+}
+
+.thank-card button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  background: white;
+}
+
+.thank-card button:hover {
+  background: rgb(96, 247, 255);
+}
+  </style>
+</head>
+
+<body>
+
+<div class="thank-card">
+  <h2>🎉 Thank You!</h2>
+  <p>Your feedback has been received. We appreciate your time and input.</p>
+
+  <button onclick="goBack()">Back to Home</button>
+</div>
+
+<script>
+function goBack() {
+  window.location.href = "main.html"; 
+}
+</script>
+
+</body>
+</html>

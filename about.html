@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Our Website</title>
+  <style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+a{
+  text-decoration: none;
+}
+
+body {
+  background: linear-gradient(135deg, #2b0a7a, #c2185b);
+  color: white;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 70px;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: 800;
+}
+
+.logo a{
+  text-decoration: none;
+  color: white;
+}
+
+.nav-links a {
+  margin: 0 45px;
+  text-decoration: none;
+  color: white;
+  opacity: 0.8;
+}
+
+.nav-links a:hover {
+  opacity: 1;
+  color: rgb(96, 247, 255);
+}
+
+.navbar button {
+  background: white;
+  color: black;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition:transform 0.3s ease-out;
+}
+.navbar button:hover{
+  transform: scale(1.05);
+  background: rgb(96, 247, 255);
+}
+.info {
+  text-align: center;
+  padding: 80px 20px 40px;
+}
+
+.info h2 {
+  font-weight: 600;
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.info p {
+  font-size: 20px;
+  word-spacing: 1px;
+  max-width: 600px;
+  margin: auto;
+  opacity: 0.9;
+}
+.features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  padding: 40px 80px;
+}
+.card {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 25px;
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.card h3 {
+  margin-bottom: 10px;
+}
+
+.card p {
+  opacity: 0.85;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  opacity: 0.7;
+}
+
+@media (max-width: 900px) {
+  .features {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+  </style>
+</head>
+
+<body>
+
+
+  <nav class="navbar">
+    <h1 class="logo"><a href="main.html">KOGANE</a></h1>
+    <div class="nav-links">
+      <a href="safety.html">Safety</a>
+      <a href="support.html">Support</a>
+      <a href="about.html">About</a>
+      <a href="developers.html">Developers</a>
+    </div>
+    <button class="btn"><a href="login.html">Open App</a></button>
+  </nav>
+
+
+  <section class="info">
+    <div class="maintext">
+      <h2>ABOUT OUR WEBSITE</h2>
+      <p>
+        Our app brings people together through fast, fun, and expressive communication. With features like real-time messaging, custom emojis, stickers, and GIFs, you can chat the way you feel. Whether you're hanging out with friends, joining communities, or just sharing moments, it’s the perfect place to connect, play, and have fun.
+      </p>
+    </div>
+  </section>
+
+  <section class="features">
+    
+    <div class="card">
+      <h3>😀 Emojis</h3>
+      <p>Express your mood with custom emojis and reactions.</p>
+    </div>
+
+    <div class="card">
+      <h3>💬 Messaging</h3>
+      <p>Fast, real-time chat with friends and communities.</p>
+    </div>
+
+    <div class="card">
+      <h3>🎨 Stickers</h3>
+      <p>Send fun stickers to make conversations more lively.</p>
+    </div>
+
+    <div class="card">
+      <h3>🎥 GIFs</h3>
+      <p>Share animated moments and reactions instantly.</p>
+    </div>
+
+    <div class="card">
+      <h3>🎮 Fun & Games</h3>
+      <p>Hang out, play, and enjoy time with your friends.</p>
+    </div>
+
+    <div class="card">
+      <h3>🌍 Community</h3>
+      <p>Build and join communities from around the world.</p>
+    </div>
+
+  </section>
+  <footer>
+    <p>© 2026 App | Made for fun 🎉</p>
+  </footer>
+
+</body>
+</html>
